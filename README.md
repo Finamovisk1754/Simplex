@@ -36,5 +36,5 @@ Este projeto implementa o **Método Simplex para Programação Linear**, incluin
 ## ▶️ Como executar
 ```bash
 pip install -r requirements.txt
-streamlit run proj.py
+streamlit run app.py
 

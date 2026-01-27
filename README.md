@@ -1,12 +1,12 @@
-📘 Simplex com Análise de Sensibilidade – Streamlit App
+# 📘 Simplex com Análise de Sensibilidade – Streamlit App
 Este projeto implementa o Método Simplex para Programação Linear, incluindo Análise de Sensibilidade completa, tudo em uma interface web interativa desenvolvida com Streamlit.
 
-🚀 Funcionalidades
-✅ 1. Resolução de Problemas de Programação Linear
+# 🚀 Funcionalidades
+# ✅ 1. Resolução de Problemas de Programação Linear
 Maximização da função objetivo
 Restrições do tipo ≤ ou ≥
 Conversão automática para forma padrão
-✅ 2. Método Simplex Completo
+# ✅ 2. Método Simplex Completo
 Tableau do Simplex montado automaticamente
 
 Pivotamento linha a linha
@@ -16,21 +16,21 @@ Verificação de:
 Solução ótima
 Problema ilimitado
 Solução inviável
-✅ 3. Análise de Sensibilidade
+# ✅ 3. Análise de Sensibilidade
 Para cada restrição, o sistema calcula:
 
 Preço-sombra (dual)
 Variação permitida de bᵢ → (delta_min, delta_max)
 Intervalo completo permitido para bᵢ
 Conversão correta para o modelo original mesmo com desigualdades ≥
-✅ 4. Variação Simultânea dos Recursos
+# ✅ 4. Variação Simultânea dos Recursos
 Permite testar um vetor Δ simultâneo
 
 Verifica:
 
 Se a mesma base permanece viável
 Novo lucro estimado: z' = z + π · Δ
-✅ 5. Interface Gráfica via Streamlit
+# ✅ 5. Interface Gráfica via Streamlit
 Campos dinâmicos para número de variáveis e restrições
 Tabelas formatadas com pandas
 Exibição clara dos resultados
@@ -42,7 +42,7 @@ Pandas	Tabelas de sensibilidade
 Streamlit	Interface web
 Simplex	Algoritmo de otimização
 Análise de Sensibilidade	Cálculo de preços-sombra e intervalos
-📦 Instalação
+# 📦 Instalação
 Clone este repositório:
 git clone https://github.com/seu_usuario/seu_repositorio.git
 cd seu_repositorio
@@ -57,11 +57,11 @@ Caso você não tenha o arquivo requirements.txt, ele deve conter:
 numpy
 pandas
 streamlit
-▶️ Como executar o projeto
+# ▶️ Como executar o projeto
 Execute este comando na pasta do projeto:
 
 streamlit run proj.py
-📊 Como Usar a Aplicação
+# 📊 Como Usar a Aplicação
 1. Informe:
 Número de variáveis
 Número de restrições
@@ -82,7 +82,7 @@ Intervalos de sensibilidade de cada bᵢ
 4. Para testar variação simultânea Δ:
 Preencha Δ₁, Δ₂, …
 Clique em Testar variação
-🧠 Funcionamento Interno (Resumo)
+# 🧠 Funcionamento Interno (Resumo)
 O sistema normaliza restrições (≥ → multiplica por -1).
 
 Constrói o tableau completo.
